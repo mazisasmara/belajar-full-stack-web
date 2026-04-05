@@ -28,3 +28,36 @@ Full Stack Developer adalah developer yang bisa mengerjakan:
 ## 📂 Struktur Repository
 
 Repository ini disusun berdasarkan hari belajar:
+belajar-full-stack/
+│
+├── Hari Pertama/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
+├── Hari Kedua/
+│   └── ...
+│
+└── README.md
+Setiap folder berisi hasil belajar pada hari tersebut.
+
+---
+
+## 📅 Progress Belajar
+
+### ✅ Hari 1
+- Pengenalan HTML
+- Membuat halaman web pertama
+- Menghubungkan CSS dan JavaScript
+
+### ⏳ Hari Berikutnya
+Akan terus diupdate seiring progress belajar.
+
+---
+
+## 🛠️ Tools yang Digunakan
+
+- Text Editor: VsCode
+- Git & GitHub
+- Browser (Firefox / Chrome)
